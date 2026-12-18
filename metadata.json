@@ -1,0 +1,6 @@
+{
+  "name": "ResearchGraph — LangGraph Research Assistant",
+  "description": "Multi-step LangGraph Research Assistant Agent workbench with live state graph orchestration, multi-turn persistence, grounded tool calling, and exportable Python deliverables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
